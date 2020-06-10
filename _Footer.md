@@ -23,6 +23,6 @@
 
 
 
- *   [Blog ](https://www.coddersclub.blogspot.com/)
+ *   [Blog ](http://www.coddersclub.blogspot.com/)
 
 
