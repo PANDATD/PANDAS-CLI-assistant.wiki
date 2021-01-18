@@ -20,5 +20,13 @@ which is build using python version 3.x <br>
   and you're able to *use pandas-cli-assistant 
 
 ## Dependencies of PANDAS-CLI-Assistant 
-
+1. beautifulsoup4==4.9.3
+1. certifi==2020.12.5
+1. chardet==4.0.0
+1. idna==2.10
+1. pyfiglet==0.8.post1
+1. requests==2.25.1
+1. soupsieve==2.1
+1. urllib3==1.26.2
+1. wikipedia==1.4.0
 
