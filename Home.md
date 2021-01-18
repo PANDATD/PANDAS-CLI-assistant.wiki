@@ -37,4 +37,3 @@ which is build using python version 3.x <br>
 ![Third](https://user-images.githubusercontent.com/50815912/82816512-e6b4c880-9eb8-11ea-99ad-4ff6c0562fda.png)
 ![five](https://user-images.githubusercontent.com/50815912/82816518-eb797c80-9eb8-11ea-8ed7-09697d7489dd.png)
 
-<iframe height="400px" width="100%" src="https://repl.it/@PANDATD/PANDAS-CLI-assistant?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>
