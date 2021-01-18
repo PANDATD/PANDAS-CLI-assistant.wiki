@@ -5,3 +5,4 @@
 ### Other Important links 
 * **[Blog](https://www.coddersclub.wordpress.com/)** 
 * **[Instagram](https://www.instagram.com/_pandatd)**
+* **[Run On Replit](https://repl.it/@PANDATD/PANDAS-CLI-assistant)**
