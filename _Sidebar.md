@@ -5,4 +5,6 @@
 ### Other Important links 
 * **[Blog](https://www.coddersclub.wordpress.com/)** 
 * **[Instagram](https://www.instagram.com/_pandatd)**
-* **[Run On Replit](https://repl.it/@PANDATD/PANDAS-CLI-assistant)**
+* **[Run On Replit](https://repl.it/@PANDATD/PANDAS-CLI-assistant)** 
+## Download 
+* **[Latest Release]([Download new release ](https://github.com/PANDATD/PANDAS-CLI-assistant/archive/v1.02.zip))**
